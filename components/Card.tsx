@@ -5,10 +5,10 @@ const Card = () => {
   return (
     <div>
         <InfoCard/>
-        <Ejercicio nombre="Puxada frontal"/>
-        <Ejercicio nombre="Remada curvada"/>
-        <Ejercicio nombre="Remada unilateral"/>
-        <Ejercicio nombre="Levantamento terra"/>
+        <Ejercicio nombre="Puxada frontal" imagen="imagePuxadaFrontal.svg"/>
+        <Ejercicio nombre="Remada curvada" imagen="imageRemadaCurvada.svg"/>
+        <Ejercicio nombre="Remada unilateral" imagen="imageRemadaUnilateral.svg"/>
+        <Ejercicio nombre="Levantamento terra" imagen="imageLevantamentoTerra.svg"/>
     </div>
   )
 }

@@ -1,0 +1,34 @@
+.ejercicioContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 8px;
+    width: 364px;
+    justify-content: space-between;
+    height: 83px;
+    border-radius: 8px;
+    background-color: rgba(41, 41, 46, 1);
+    padding: 10px;
+}
+
+.infoContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 8px 16px;
+}
+
+.nombreEjercicio{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 160%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.repeticiones{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(196, 196, 204, 1);
+}

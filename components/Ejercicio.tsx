@@ -1,4 +1,5 @@
 import Image from "next/image";
+import "@/components/Ejercicio.css"
 
 type parametros = {
     nombre: string,
@@ -8,14 +9,14 @@ type parametros = {
 const Ejercicio = ({nombre, imagen}: parametros) => {
 const flecha = "flecha.svg"
     return (
-    <div>
+    <div className="ejercicioContainer">
         <Image src={imagen} alt="imagen ejercicio" width={67} height={67}/>
-        <div>
-            <h2>{nombre}</h2>
-            <p>3 séries x 12 repetiçõess</p>
+        <div className="infoContainer">
+            <h2 className="nombreEjercicio">{nombre}</h2>
+            <p className="repeticiones">3 séries x 12 repetições</p>
         </div>
-        <div>
-            <Image src={flecha} alt="flecha" width={9} height={16.5}/>
+        <div className="flechaContainer">
+            <Image src={flecha} alt="flecha" width={40} height={40}/>
         </div>
     </div>
   )

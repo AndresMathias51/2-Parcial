@@ -1,0 +1,19 @@
+.tituloContainer{
+    display: flex;
+    flex-direction: row;
+    width: 364px;
+    height: 26px;
+    justify-content: space-between;
+}
+.titulo{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    color: rgba(196, 196, 204, 1);
+}
+.numEjercicios{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(196, 196, 204, 1);
+}
